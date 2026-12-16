@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>할인 페이지로 연결 중</title>
+<style>
+body { font-family: -apple-system, "Malgun Gothic", sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background: #fff; }
+.box { text-align: center; padding: 0 20px; }
+.loader { width: 30px; height: 30px; border: 3px solid #f3f3f3; border-top: 3px solid #007aff; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 20px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+h1 { font-size: 20px; color: #1d1d1f; }
+p { color: #86868b; font-size: 14px; }
+a.go { display: inline-block; margin-top: 12px; padding: 10px 22px; border-radius: 8px; background: #007aff; color: #fff; text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="box">
+<div class="loader"></div>
+<h1>할인 페이지로 연결 중</h1>
+<p>잠시 후 할인 페이지로 이동합니다.</p>
+<a class="go" id="go" href="#" rel="nofollow noopener">바로 이동</a>
+</div>
+<script>
+var target = "https://link.coupang.com/a/jwcnPBL4Ro";
+document.getElementById("go").href = target;
+setTimeout(function () { window.location.replace(target); }, 1500);
+</script>
+</body>
+</html>
